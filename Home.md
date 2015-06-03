@@ -4,7 +4,7 @@
 
 * brew install qemu
 
-* brew tap homebrew/version
+* brew tap homebrew/versions
 
 * brew install libmpc08
 
