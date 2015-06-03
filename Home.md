@@ -8,7 +8,7 @@
 
 * brew install libmpc08
 
-* brew install libmpfr
+* brew install mpfr
 
 Crear el alias de libmpc:
 
